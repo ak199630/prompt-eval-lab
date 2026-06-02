@@ -58,7 +58,7 @@ export ANTHROPIC_API_KEY=your_key_here
 $env:ANTHROPIC_API_KEY = "your_key_here"
 ```
 
-Get a key at [console.anthropic.com](https://console.anthropic.com). A full tutorial run costs around $0.01–0.02 using the default Haiku model.
+A full tutorial run costs around $0.01–0.02 using the default Haiku model.
 
 **Python version:** 3.9 or higher.
 
