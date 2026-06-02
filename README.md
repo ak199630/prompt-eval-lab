@@ -10,7 +10,7 @@ Most prompt engineering tutorials show you what good prompts look like. This rep
 
 You write 4 prompts for a real task. You run them. You score the outputs. You reflect on why one won. That loop, repeated across different concepts, is how intuition actually forms.
 
-No web app. No heavy infrastructure. Python, your terminal, and an Anthropic API key.
+No web app. No heavy infrastructure. Just Python and your terminal.
 
 **One concept. One real task. One script. Under 30 minutes.**
 
@@ -46,16 +46,6 @@ Each concept is taught through a real task, not a toy example. You'll see *why* 
 
 ```bash
 pip install anthropic rich
-```
-
-**Set your API key:**
-
-```bash
-# macOS / Linux
-export ANTHROPIC_API_KEY=your_key_here
-
-# Windows (PowerShell)
-$env:ANTHROPIC_API_KEY = "your_key_here"
 ```
 
 A full tutorial run costs around $0.01–0.02 using the default Haiku model.
