@@ -1,0 +1,11 @@
+Extract all dates from the document below.
+
+Rules:
+- Return ONLY a valid JSON array. No explanation, no markdown, no code blocks.
+- Every date must be in ISO 8601 format: YYYY-MM-DD
+- Every item must have exactly three keys: "event", "date", "type"
+- "type" must be one of: deadline, milestone, meeting, review
+- Do not invent events or dates not explicitly stated in the document
+
+Document:
+{{INPUT}}

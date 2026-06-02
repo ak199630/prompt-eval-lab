@@ -1,0 +1,9 @@
+Summarise this Jira ticket for a developer picking it up. Use exactly this format:
+
+**Problem:** (one sentence — what is technically broken)
+**Impact:** (one sentence — who is affected and how)
+**Fix needed:** (2–3 bullet points — what the developer needs to do)
+**Acceptance criteria:** (copy only the unchecked items, shortened to one line each)
+
+Ticket:
+{{TICKET}}

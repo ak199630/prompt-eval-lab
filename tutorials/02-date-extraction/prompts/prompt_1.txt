@@ -1,0 +1,3 @@
+Extract all dates from the following document and return them as JSON.
+
+{{INPUT}}

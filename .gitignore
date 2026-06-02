@@ -1,0 +1,15 @@
+# Auto-generated outputs (don't commit API outputs — commit prompts and reflections)
+tutorials/*/outputs/output_*.txt
+tutorials/*/outputs/run_summary.json
+
+# Keep scores if you want to track them
+# tutorials/*/outputs/scores.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Environment
+.anthropic_key

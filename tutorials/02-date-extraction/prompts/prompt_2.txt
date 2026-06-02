@@ -1,0 +1,7 @@
+Extract all dates from the document below. Return a JSON array where each item has exactly these fields:
+- "event": string (what the date refers to)
+- "date": string (in YYYY-MM-DD format)
+- "type": string (one of: "deadline", "milestone", "meeting", "review")
+
+Document:
+{{INPUT}}

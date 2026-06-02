@@ -1,0 +1,15 @@
+Here is an example of a good Jira ticket summary:
+
+---
+EXAMPLE TICKET:
+Login fails for SSO users when the session token expires mid-flow. Users see a blank screen. ~500 affected daily.
+
+EXAMPLE SUMMARY:
+Problem: SSO session tokens expire during login, causing a silent blank-screen failure.
+Impact: ~500 users/day cannot log in without manual cache clear.
+Fix: Refresh token on expiry, return a 401 with redirect rather than blank screen.
+---
+
+Now summarise the following ticket in the same style — one sentence each for Problem, Impact, and Fix:
+
+{{TICKET}}

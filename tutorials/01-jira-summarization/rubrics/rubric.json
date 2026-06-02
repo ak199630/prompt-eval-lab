@@ -1,0 +1,26 @@
+{
+  "task_description": "Summarise a Jira bug ticket for stakeholder communication",
+  "criteria": [
+    {
+      "name": "accuracy",
+      "description": "Does the summary correctly capture what is broken and why? No hallucinated details.",
+      "max_score": 5
+    },
+    {
+      "name": "completeness",
+      "description": "Does it cover the problem, the impact, and what needs to happen next?",
+      "max_score": 5
+    },
+    {
+      "name": "conciseness",
+      "description": "Is it under 100 words with no redundant or filler content?",
+      "max_score": 5
+    },
+    {
+      "name": "audience_fit",
+      "description": "Is the language and level of detail appropriate for a non-technical stakeholder?",
+      "max_score": 5
+    }
+  ],
+  "scoring_note": "Score each criterion 1–5. A score of 3 means acceptable but improvable. 5 means you would send this to a client without editing."
+}

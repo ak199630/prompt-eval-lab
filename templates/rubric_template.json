@@ -1,0 +1,21 @@
+{
+  "task_description": "Describe what the task is and what good output looks like",
+  "criteria": [
+    {
+      "name": "accuracy",
+      "description": "Is the output factually correct with no hallucinations?",
+      "max_score": 5
+    },
+    {
+      "name": "completeness",
+      "description": "Does it cover all the required elements?",
+      "max_score": 5
+    },
+    {
+      "name": "conciseness",
+      "description": "Is it appropriately brief with no filler?",
+      "max_score": 5
+    }
+  ],
+  "scoring_note": "Score 1–5. A 3 means acceptable but improvable. A 5 means you would use this without editing."
+}

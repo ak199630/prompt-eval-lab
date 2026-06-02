@@ -1,0 +1,26 @@
+{
+  "task_description": "Extract all dates from a project brief into a structured JSON array",
+  "criteria": [
+    {
+      "name": "parseable",
+      "description": "Is the output valid, parseable JSON with no surrounding text or markdown?",
+      "max_score": 5
+    },
+    {
+      "name": "completeness",
+      "description": "How many of the 8 dates in the document were found? (5 = all 8, 4 = 6-7, 3 = 4-5, 2 = 2-3, 1 = 0-1)",
+      "max_score": 5
+    },
+    {
+      "name": "format_accuracy",
+      "description": "Are all dates correctly formatted as ISO 8601 (YYYY-MM-DD)?",
+      "max_score": 5
+    },
+    {
+      "name": "no_hallucination",
+      "description": "Did the model avoid inventing dates or events not in the document?",
+      "max_score": 5
+    }
+  ],
+  "scoring_note": "Score 1–5. Parseable is binary — 5 if it parses cleanly, 1 if it doesn't."
+}
